@@ -1,0 +1,8 @@
+<vtiger>
+   <application name="hello_world" label="Hello World" version="1.0.0">
+       <files>
+           <include match="index.html" />
+           <include match="index.css" />
+       </files>
+   </application>
+</vtiger>
